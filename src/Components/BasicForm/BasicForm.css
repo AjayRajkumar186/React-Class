@@ -1,0 +1,80 @@
+.page-container {
+  padding: 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+.form-card{
+  max-width: 100%;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  padding: 24px;
+}
+
+.table-card {
+  max-width: 100%;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #e6c317;
+  margin-bottom: 20px;
+}
+
+.ant-input,
+.ant-picker,
+.ant-select-selector {
+  border-radius: 6px !important;
+}
+
+.btn-group {
+  display: flex;
+  gap: 12px;
+}
+
+.ant-btn {
+  height: 42px;
+  font-size: 15px;
+}
+
+.form-card .ant-form-item-label > label {
+  font-weight: 500;
+}
+
+
+
+.ant-radio-group {
+  display: flex;
+  gap: 12px;
+}
+
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+
+@media (max-width: 991px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 575px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-group button {
+    width: 100%;
+  }
+}
+
